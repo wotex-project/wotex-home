@@ -68,7 +68,7 @@ defmodule WotexHome.NervesImageCheckTest do
           "docs/provenance/license-inputs/maude-3.5.1-COPYING",
         "ex_maude-0.5.0/priv/maude/THIRD_PARTY_NOTICES.md" =>
           "docs/provenance/license-inputs/ex-maude-THIRD_PARTY_NOTICES.md",
-        "db_connection-2.10.2/priv/LICENSE" =>
+        "db_connection-2.10.3/priv/LICENSE" =>
           "docs/provenance/license-inputs/apache-2.0-LICENSE.txt",
         "rustler_precompiled-0.10.0/priv/LICENSE" =>
           "docs/provenance/license-inputs/apache-2.0-LICENSE.txt",

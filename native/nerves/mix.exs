@@ -46,6 +46,8 @@ defmodule WotexHome.Firmware.MixProject do
   defp release do
     [
       overwrite: true,
+      # EMQTT ships its CLI helper outside its OTP application dependencies.
+      applications: [getopt: :load],
       include_erts: &Nerves.Release.erts/0,
       steps: [
         &Nerves.Release.init/1,
@@ -96,7 +98,7 @@ defmodule WotexHome.Firmware.MixProject do
 
     apache = Path.join(home_root, "docs/provenance/license-inputs/apache-2.0-LICENSE.txt")
 
-    for package <- ["db_connection-2.10.2", "rustler_precompiled-0.10.0"] do
+    for package <- ["db_connection-2.10.3", "rustler_precompiled-0.10.0"] do
       directory = Path.join([release.path, "lib", package])
 
       if not File.dir?(directory),

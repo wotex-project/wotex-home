@@ -27,6 +27,8 @@ defmodule WotexHome.MixProject do
       ],
       releases: [
         wotex_home: [
+          # EMQTT ships its CLI helper outside its OTP application dependencies.
+          applications: [getopt: :load],
           steps: [
             :assemble,
             &prepare_public_registry/1,
@@ -229,7 +231,7 @@ defmodule WotexHome.MixProject do
   defp include_apache_license_inputs(release) do
     source = Path.join(__DIR__, "docs/provenance/license-inputs/apache-2.0-LICENSE.txt")
 
-    for package <- ["db_connection-2.10.2", "rustler_precompiled-0.10.0"] do
+    for package <- ["db_connection-2.10.3", "rustler_precompiled-0.10.0"] do
       directory = Path.join([release.path, "lib", package])
 
       if not File.dir?(directory),

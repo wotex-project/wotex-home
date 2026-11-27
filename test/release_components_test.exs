@@ -128,7 +128,7 @@ defmodule WotexHome.ReleaseComponentsTest do
     release: release
   } do
     for {component, name} <- [
-          {"db_connection-2.10.2", "db_connection"},
+          {"db_connection-2.10.3", "db_connection"},
           {"rustler_precompiled-0.10.0", "rustler_precompiled"}
         ] do
       for file <- ~w(README.md hex_metadata.config) do

@@ -30,9 +30,9 @@ defmodule Woh.Tool.ReleaseComponents do
   @wotex_udp_notice {"docs/provenance/license-inputs/wotex-udp-NOTICE",
                      "bcca87818ff8c8cef81cbd63844a8606032e9fc43fdbbc26051b70764f5c3558"}
   @package_notices %{
-    "db_connection-2.10.2" => %{
+    "db_connection-2.10.3" => %{
       "README.md" => "457f9fa82cc8f0df65a7e294d5d9f04e487b265ecb5e592309601f72f637f707",
-      "hex_metadata.config" => "e4b67e7e2e28998a24fded745ebbc9dfebc051a532f4b597fca581039535fced"
+      "hex_metadata.config" => "393440ac2a52bf293c5d751a2f6358b165efc4230094e54518bd5c6d1153fdbc"
     },
     "rustler_precompiled-0.10.0" => %{
       "README.md" => "9985d093ecf34a3fe736b440ca424b299cab3d41a6bd659ef1eddbd4ef57a12e",

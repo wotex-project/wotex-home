@@ -153,7 +153,7 @@ defmodule Woh.Tool.ReleaseSmoke do
         {:error, "release has no exact WoTEx UDP license and notice"}
 
       true ->
-        Enum.reduce_while(~w(db_connection-2.10.2 rustler_precompiled-0.10.0), :ok, fn package,
+        Enum.reduce_while(~w(db_connection-2.10.3 rustler_precompiled-0.10.0), :ok, fn package,
                                                                                        _ ->
           path = Path.join([root, "lib", package, "priv/LICENSE"])
 
