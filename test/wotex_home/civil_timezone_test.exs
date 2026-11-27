@@ -155,7 +155,8 @@ defmodule WotexHome.CivilTimezoneTest do
     assert {:error, :invalid_timezone_data} = CivilTimezone.provider(%{zone | offsets: [1]})
 
     if Code.ensure_loaded?(ExBooking.TimeZoneProvider) and
-         function_exported?(ExBooking, :civil_occurrences, 3) do
+         function_exported?(ExBooking.TimeZoneProvider, :new, 2) and
+         Code.ensure_loaded?(ExBooking) and function_exported?(ExBooking, :civil_occurrences, 3) do
       assert {:ok, provider} = CivilTimezone.provider(zone)
       assert provider.module == CivilTimezone and provider.context == encoded
     else
