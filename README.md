@@ -22,6 +22,12 @@ operator-owned authority, with a native macOS application, an optional shared
 Linux server and a Nerves appliance profile. A vendor cloud, an AI model and a
 working internet connection are never prerequisites for ordinary control.
 
+The [first product milestone](docs/plans/implementation.md#english-voice-and-conversational-m1)
+requires English push-to-talk and text on the installed system. The plan assigns speech
+and conversation to shared local Refpath services. Home owns device decisions
+and the account of what happened. That integration and its physical tests
+remain open. Manual controls must still work when speech is unavailable.
+
 The target works entirely on the Mac while its controller is awake and running.
 An optional server can share an existing Linux/Pi machine and keep schedules
 running while the laptop is off; a dedicated appliance image is another choice.
@@ -98,7 +104,7 @@ payload previews outside the BEAM. Its results are explicitly unqualified;
 production profile activation and signed/board containment remain separate gates.
 See the [component contract](docs/specs/WOH.17-component-extensions.md).
 
-The accepted next build direction is independently delivered profile data under
+The device integration work uses independently delivered profile data under
 [WOH.18](docs/specs/WOH.18-portable-profile-admission.md), using existing host
 bindings and Authority/Store admission. The [shared plan](docs/plans/portable-profile-admission.md)
 keeps the WIT runtime optional and reuses existing bounded rule source. Bounded
@@ -121,7 +127,7 @@ private profile custody and one-use reviews after Store ownership.
 | Automation | Rules admitted against declared semantics, then checked again against current state before every effect |
 | Durable outcomes | Scoped request receipts that distinguish held work, protocol acceptance, reported state and unknown physical outcome |
 | Local interfaces | One authority shared by the macOS app, CLI, appliance and optional ecosystem clients |
-| Natural language | An optional offline DistilBERT adapter that proposes a bounded intent; it never grants permission or bypasses the command gate |
+| Natural language | [English voice and text](docs/specs/WOH.06-local-intent.md) are required for M1. The separate DistilBERT experiment proposes a bounded intent and cannot authorize a command. |
 | Recovery | Versioned backups, fenced authority transfer, release inventories and explicit rollback qualification |
 
 These are product contracts. Individual implementation and acceptance states are

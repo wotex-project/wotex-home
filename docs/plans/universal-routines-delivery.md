@@ -1,6 +1,6 @@
 # Universal profiles and routines delivery
 
-Version: 0.1.48. Updated: 2026-10-16. Accepted build order; implementation and
+Version: 0.1.49. Updated: 2026-12-13. Accepted build order; implementation and
 evidence remain separate. No dependency or device operation is changed by this plan.
 
 ## Sources and reconciliation
@@ -84,8 +84,9 @@ public APIs; nine calendar archive cases and its 120-test fast gate pass. Home's
 230-vector local-label case through the extracted producer seam, plus gap/fold/
 second-fold paging, original encoding, context/cursor and precision checks. Its
 existing restricted 360-case Boolean comparison remains separately scoped. The
-exact archives are development cohorts; Home selects no runtime dependency or
-new temporal admission from this evidence. WRO.04's frozen-time proposal runner
+archive comparisons preceded runtime selection. The [current selection](#composed-calculation-implementation)
+and [restricted calendar runtime](../specs/routine-temporal-runtime-v1.md)
+record the later adoption. WRO.04's frozen-time proposal runner
 also passes its native cohort, with only inconclusive admission; wider models
 remain open.
 

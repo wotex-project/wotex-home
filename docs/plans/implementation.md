@@ -1,6 +1,6 @@
 # Implementation order and release gates
 
-Version: 0.2.175. Updated: 2026-11-01. This plan separates executable slices from external acceptance gates.
+Version: 0.2.176. Updated: 2026-12-13. This plan separates executable slices from external acceptance gates.
 
 Spec numbers are identifiers, not implementation order. The [catalogue](../specs/catalogue.yaml) tracks implementation and evidence status separately. A completed pure slice is not an implemented physical controller.
 
@@ -123,6 +123,26 @@ semantics or a second progress ledger. All are open.
 | G08 Privacy/disposal/restore | Scoped canaries across conversation/audio/derived data/logs/export/backup, real retention/disposal and suppressed stale restore, native unresolved originals/spent roots retained and single owner fenced. |
 | G09 Operational boundedness | Actual model/speech/storage/capture/tool caps, overload/noisy-neighbor, cancelled/dead workers, observations/alarms responsiveness, device/host/power/restart recovery and no duplicate effect. Report measured supported conditions, not a universal safety/performance promise. |
 | G10 Whole release | Independently review J01–J10 and C/U/A/P traceability, consented English quality evidence, precise public support/help/release claims, accountable licensing and exact retained evidence for every mandatory owner case. Documentation checks cannot close installed/physical or legal/safety qualification. |
+
+### Measuring the installed conversation
+
+[Home Assistant's local voice guide](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/)
+distinguishes constrained recognition from open transcription. Its
+[Assist pipeline](https://contributors.home-assistant.io/core/internals/assist-pipelines/)
+reports recognition, intent and generated audio separately. Generating audio
+can succeed while the household hears nothing. For G02, measure the
+[WOH.06](../specs/WOH.06-local-intent.md) response target from utterance end
+to the first audible words that answer, clarify or report the task's state.
+Exclude chimes and filler. Record recognition, task decision, synthesis and
+playback times separately on the same turn so a slow speaker path is visible.
+Report cold starts, missing playback and failures alongside the warm percentile.
+
+Join G02 to G04 and G08 on the installed light path. Interrupt audio output
+after handoff and lose the device reply. Reopen Activity by text, recover the
+original operation and compare it with independent readback. The household
+must see uncertainty until supported by evidence. Restoring speech must
+neither repeat the request nor turn a spoken acknowledgement into a confirmed
+effect. Score the audible response and the device outcome independently.
 
 ### Documentation delivery and validation handoff
 
@@ -465,6 +485,10 @@ Exit: no vendor branches above profiles and no optimistic physical-success claim
 Package an opt-in per-user background controller, authenticated local IPC and a narrow native credential broker. Build the SwiftUI shell against semantic snapshots/receipts. Compose inspect, compare, request-change, monitor and draft-rule tasks at the H08-08 compact, medium and expanded content edges while preserving enrolled Thing, observation-quality, authority, operation and physical-outcome meaning. Test window close, service disable, sleep/wake, logout, Keychain and USB lifecycle under a fresh account. Record the actual host availability limits.
 
 ## 7. Required local demonstration profile
+
+This section applies only to the separate WOH.13 demonstration. Keep its
+classifier work outside the M1 critical path. The installed English product
+requires B01–B12 and G01–G10 above regardless of this experiment's result.
 
 The Elixir `mix woh.intent.train` task now checks the pinned base and authored split, trains a native Nx DistilBERT candidate and compares it with exact grammar and a compact character n-gram baseline. One five-epoch run accepted 16/20 held-out allowed phrases after the grammar/alias gate, while both baselines accepted 20/20; all had 0/44 false accepts on this small synthetic set. The earlier Safetensors candidate accepted 17/20 under a different recipe. Both remain rejected. Next obtain an independently sourced cohort, improve and recalibrate the model without weakening the command gate, install a bounded offline inference runtime and pin the artifact manifest in a release. Preinstall all artifacts. The Goatmire run rejects an isolated bad draft with zero physical effects, then executes a legitimately admitted light request. Typed control, verifier failure and RF fallback remain honest alternate cases.
 

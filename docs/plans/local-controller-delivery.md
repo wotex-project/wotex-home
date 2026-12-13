@@ -1,6 +1,6 @@
 # Local controller delivery plan
 
-Version: 0.1.31. Updated: 2026-11-01. Accepted target sequence; development Linux delivery, narrow temporal mechanisms, private TLS identity, explicit core LAN transport and bootstrap/ordinary native clients are partial; public association CAS, paired app custody, bounded exchange guards and private selected/original-purpose factories, first capture, closed recovery and bounded coordinator publication are implemented. Shared selection/reads, paired first-power composition and last resolved power receipt lookup are implemented development entries; installed signed success, certificate-clock qualification, broader paired receipt history/remaining tools, expanded admission and sensor mapping successors remain unfinished.
+Version: 0.1.32. Updated: 2026-12-13. Accepted target sequence; development Linux delivery, narrow temporal mechanisms, private TLS identity, explicit core LAN transport and bootstrap/ordinary native clients are partial; public association CAS, paired app custody, bounded exchange guards and private selected/original-purpose factories, first capture, closed recovery and bounded coordinator publication are implemented. Shared selection/reads, paired first-power composition and last resolved power receipt lookup are implemented development entries; installed signed success, certificate-clock qualification, broader paired receipt history/remaining tools, expanded admission and sensor mapping successors remain unfinished.
 
 The accepted [English voice/conversational M1](implementation.md#english-voice-and-conversational-m1) now joins this controller delivery to WOH.06's primary English push-to-talk/text, qualified local Refpath consumption and complete Home receiving journeys. That existing tracker is the sole M1 progress owner. Controller/paired/native mechanics and all bounded evidence below remain intact; a new interaction does not enable physical dispatch, complete installed custody, qualify Linux/Nerves or bypass current Store authority. No second checklist or agent runtime is introduced here.
 
@@ -48,10 +48,10 @@ and temporary previews removed; no full release was built for these checks.
 Continue installed signed/issuer qualification separately, then the broader
 paired tool/history and admitted temporal successors in this plan.
 
-The next temporal join uses a separate generic civil query rather than
+The calendar integration uses a separate generic civil query rather than
 re-anchoring an RRULE and changing its original ordinal. ExBooking's
 [bounded civil occurrence contract](../../../ex_booking/docs/specs/SP.09-civil-occurrences.md)
-and complete-ambiguity extension are implemented at local commit `16a9d0d`.
+and complete-ambiguity extension were evaluated at commit `16a9d0d`.
 Its full local quality milestone passed 429 checks with 97.1% coverage,
 the extracted consumer and all six notebooks. The optional civil callback
 preserves complete ambiguities of 2–732 alternatives, including stable local
@@ -68,30 +68,27 @@ counts. Its owning full milestone passes 160 tests with 95.3% coverage.
 Query-independent original/database identities, complete output limits,
 checked event binding and no-application-start calculation remain intact.
 
-Home still consumes pinned ExBooking `25ad045`, has no selected Routines runtime
-dependency and has not replaced its recurrence calculator. Its current TZif
-calculator supports more than two instants and offsets wider than the existing
-routine provider's ±86400-second compatibility profile. Next specify and build
-a separately identified immutable civil provider and original-occurrence join
-that preserve all supported candidates, current local-date selection order,
-first-fold policy, UTC headroom and unchanged durable originals. The generic
-successors now represent those cases; using the narrower legacy provider would
-still lose supported behavior.
+Home now selects ExBooking and WoTEx Routines in [mix.exs](../../mix.exs)
+and [mix.lock](../../mix.lock). The producer results above describe earlier
+archive inputs. The [current Routines selection](universal-routines-delivery.md#composed-calculation-implementation)
+and [runtime evidence](../provenance/routines-runtime-2026-10.md) describe
+different revisions. Compare the selected inputs before reusing a result.
 
-The [civil calculation contract](../specs/routine-civil-calculation-v1.md) and
-[complete runtime contract](../specs/routine-temporal-runtime-v1.md) now freeze
-those requirements before code: a separate provider, one-label public queries,
-unchanged original identities, the ten-application temporal cohort and v4
-correspondence, plus the eleven-application Store guard union. The provider and
-complete pure candidate now have
-[exact Home archive evidence](../provenance/routines-civil-2026-10.md): all 230
-local labels, 112 recurrence vectors, later one-shot folds, local-date ordering,
-maximum ambiguity, native refusals and no-start calculation pass. Twenty-seven
-focused Home tests, fourteen civil/provider archive cases and the unchanged
-restricted 360-scenario corpus are green. Next select coherent runtime pins,
-bind the complete v4 proof/inventory and exercise actual SQLite boundaries. The
-existing Home-only temporal digest cannot certify changed producer code. Existing
-native and physical qualification gates remain independent of these calculations.
+[Recurrence](../../lib/wotex_home/schedules/recurrence.ex) delegates once,
+daily and weekday schedules to [RoutineCalendar](../../lib/wotex_home/schedules/routine_calendar.ex).
+A recurring label uses its first resolved instant. Restarting after that
+instant cannot turn a later fold into another occurrence. A one-shot keeps
+the explicitly reviewed instant. UTC intervals and monotonic countdowns
+remain separate. Producer refusal propagates without a second calculator.
+
+The [civil calculation](../specs/routine-civil-calculation-v1.md) and
+[restricted runtime](../specs/routine-temporal-runtime-v1.md) include software
+evidence for the provider, runtime identity and bounded Store cases. Continue
+C and B07 with installed clock and sleep recovery. Suspend across the first
+instant of a repeated local time and resume between folds. Compare the
+durable original, missed or catch-up disposition and visible next occurrence
+with an uninterrupted run. Check a reviewed later-fold one-shot separately.
+Leave wider automation and physical dispatch subject to their own gates.
 
 ## Product outcome
 
@@ -147,8 +144,8 @@ never a prerequisite for ordinary profiles or the initial local product.
 | --- | --- | --- |
 | A — preserve durable ownership | Finish the existing transfer/isolation/recovery/clock and receipt boundary already in the main plan; keep one Store and default-disabled physical dispatch | Current contract/catalogue checks and focused recovery/authority cases; destination cannot activate before actual source retirement/isolation and current trust. Do not weaken unfinished gates to make setup convenient. |
 | B — complete one local product path | Finish installed Mac service/credential bootstrap, device/profile review, current control/receipt view and independently qualified direct-light path | H08-T1–T7/H18-T10 and the exact existing LIFX hardware cases. A fresh supported Mac account can operate offline; uncertainty remains visible. Enrollment does not automatically qualify or grant control. |
-| C — autonomous time schedules | Implement the closed calendar/interval/countdown successor, independent temporal oracle, durable occurrence schema, current guard joins and schedule author/revision lifecycle; expose draft/review/activate/suspend/next/missed status through Authority/CLI/native UI | H04-T8/T9; canonical schemas/receipt/root/retention encodings and migration fixed before code. Independent DST/clock/crash races plus actual host clock/sleep behavior. Existing explicit admission cannot be reused as temporal proof. |
-| D — shared Linux host | Package the same locked core for Debian 13 arm64/amd64; add owned service account/unit, private state/runtime paths, native inventory, local install/update/uninstall/preflight and measured resource bounds | H19-T1/T5–T7. Create `native/linux/README.md` with exact real commands when built; fresh-host offline installation beside an unrelated job. No OS replacement, mandatory container or unreviewed global changes. Start private local setup before enabling LAN. |
+| C — autonomous time schedules | Build on the existing recurrence and occurrence owners. Complete the independent temporal oracle, current guard joins and schedule author/revision lifecycle; expose draft/review/activate/suspend/next/missed status through Authority/CLI/native UI | H04-T8/T9; canonical schemas/receipt/root/retention encodings and migration fixed before code. Independent DST/clock/crash races plus actual host clock/sleep behavior. Existing explicit admission cannot be reused as temporal proof. |
+| D — shared Linux host | Complete amd64 assembly alongside the development arm64 payload. Qualify service ownership, storage, lifecycle and resource limits on each supported Debian 13 host | H19-T1/T5–T7. Use the existing [Linux guide](../../native/linux/README.md) for a fresh offline install beside an unrelated job. Verify update, restart and removal under systemd. No OS replacement, mandatory container or unreviewed global changes. Start private local setup before enabling LAN. |
 | E — paired LAN channel and Mac client | Freeze invitation/bootstrap/TLS/framing fixtures, implement finite local pairing through Authority, scoped credentials, pinned offline identity and controller selection; retain original operations across UI restart | H15-T8/H08-T9 with independent OTP/Apple peers, revoked/lost-response cases, secret-absence audit and real installed headless pairing. Discovery is optional; manual endpoint works. Local effects never fall back when a remote owner is lost. |
 | F — optional owner relocation and server operation | Join existing fenced transfer with exact artifact/profile/rule/receipt inventory and new controller association; run server-owned admitted schedules while all clients are off | H19-T2–T4/T8; transfer/restore partition campaigns, original receipt scope, no implicit activation from copied/restored state or dual writer. Same-owner restart resumes only the revalidated retained schedule basis. Mac-off/WAN-off operation and server reboot/power/storage campaigns separately. An offline clock must have a qualified source or explicit local establishment. |
 | G — independently authored sensor profiles | Freeze v2 schemas/projection identities and first Zigbee ZCL / local MQTT observation binding contracts; implement common exact sensor capability contracts, multi-channel review/rendering and lifecycle joins | H01-T6/H03-T7/H18-T11/T12; two independent authors, multi-channel sensor, two protocol paths, no Home source/binary edit for subsequent supported models. Public protocol consumer fixtures and actual sensor cohorts recorded separately. Existing v1 bytes and approvals remain valid under their original semantics. |
