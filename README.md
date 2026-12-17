@@ -1,5 +1,10 @@
 # WoTEx Home
 
+> **Maintenance transition.** New residential product work moves to
+> `r3bim/home/`. This checkout remains the compatibility and recovery source.
+> Follow the [transfer gates](docs/plans/r3bim-transfer.md) before changing an
+> installation. Existing service names and operator data stay in place.
+
 [![CI](https://github.com/wotex-project/wotex-home/actions/workflows/ci.yml/badge.svg)](https://github.com/wotex-project/wotex-home/actions/workflows/ci.yml)
 ![Status: Experimental](https://img.shields.io/badge/status-experimental-orange.svg)
 ![Runtime: Elixir/OTP](https://img.shields.io/badge/runtime-Elixir%2FOTP-4B275F.svg)
