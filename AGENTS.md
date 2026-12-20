@@ -23,6 +23,7 @@ are met. AI proposals do not authorize control.
 ## Work and Git
 
 - Preserve unrelated changes and existing local client settings.
+- Limit commit subjects to 70 characters, including the prefix.
 - Make logical local commits with a single concise subject, no spec IDs and no
   commit body. Keep spec references in their owning project documentation.
 - Never push a branch, tag, commit or other Git ref. The user performs all pushes.
