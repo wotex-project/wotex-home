@@ -308,8 +308,12 @@ defmodule WotexHome.NativeAuthoringDataSelectionTest do
           private(child, "selections.json", bytes)
           {:ok, before} = Store.revision(store)
 
-          assert {:ok, "refused\n"} =
-                   run(executable, socket, child, credential, "selection-refused")
+          mode =
+            if fault in ~w(missing wrong-kind revision other-owner),
+              do: "selection-retired",
+              else: "selection-refused"
+
+          assert {:ok, "refused\n"} = run(executable, socket, child, credential, mode)
 
           assert {:ok, after_refused} = Store.revision(store)
           # Explicit draft import only; no candidate.
@@ -358,7 +362,7 @@ defmodule WotexHome.NativeAuthoringDataSelectionTest do
           peer_socket = Path.join(root, "aggregate.sock")
           {listener, task} = proxy(peer_socket, socket, child, captured, objects)
           {:ok, before} = Store.revision(store)
-          result = run(executable, peer_socket, child, credential, "selection-refused")
+          result = run(executable, peer_socket, child, credential, "selection-retired")
           stop_proxy(listener, task)
           assert {:ok, "refused\n"} = result
 
@@ -380,7 +384,7 @@ defmodule WotexHome.NativeAuthoringDataSelectionTest do
           peer_socket = Path.join(root, family <> "-peer-" <> fault <> ".sock")
           {listener, task} = proxy(peer_socket, socket, child, captured, fault)
           {:ok, before} = Store.revision(store)
-          result = run(executable, peer_socket, child, credential, "selection-refused")
+          result = run(executable, peer_socket, child, credential, "selection-retired")
           stop_proxy(listener, task)
           assert {:ok, "refused\n"} = result
           assert Enum.all?(Agent.get(captured, & &1), fn {kind, _} -> kind == "import" end)

@@ -88,7 +88,12 @@ struct NativeMappingEditorLiveSmoke {
                     await gate.release(); await pending.value
                     try require(delayed.details.isEmpty && delayed.ownedDraft == nil && !delayed.canSubmit && !delayed.busy, "retired decision")
                     if phase == "load" || ["session", "wake", "cancel"].contains(event) { try require(delayed.mappingContext == nil, "retired context") }
-                    try require(Array(delayed.mappingFields.channels.utf8) == Array(fields.channels.utf8), "preserved text")
+                    if event == "session" || event == "wake" {
+                        try require(delayed.mappingFields.channels == NativeMappingDraftFields().channels &&
+                            delayed.mappingFields.binding == nil, "retired private fields")
+                    } else {
+                        try require(Array(delayed.mappingFields.channels.utf8) == Array(fields.channels.utf8), "preserved text for \(phase) \(event)")
+                    }
                 }
             }
             for width in [480, 600, 720, 980, 1320] { try await render(model, width: width, mode: "prepared") }

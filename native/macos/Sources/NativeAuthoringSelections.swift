@@ -5,8 +5,15 @@ struct NativeAuthoringSelections: Sendable {
     static func read(_ url: URL?) throws -> Self {
         guard let url else { return Self(sources: [], fixtures: []) }
         let bytes = try NativeAuthoringFiles.read(url, maximum: 16384)
-        try StrictLocalJSON.check(bytes, maximumDepth: 3)
-        guard let root = try JSONSerialization.jsonObject(with: bytes) as? [String: Any],
+        // This is a local selection file. No controller request has run yet.
+        let document: Any
+        do {
+            try StrictLocalJSON.check(bytes, maximumDepth: 3)
+            document = try JSONSerialization.jsonObject(with: bytes)
+        } catch {
+            throw LocalHealthError.invalidProfileRequest
+        }
+        guard let root = document as? [String: Any],
               Set(root.keys) == Set(["source_refs", "fixture_refs"]) else { throw LocalHealthError.invalidProfileRequest }
         func handles(_ value: Any?) throws -> [NativeAuthoringObjectHandle] {
             guard let list = value as? [[String: Any]], list.count <= 32 else { throw LocalHealthError.invalidProfileRequest }

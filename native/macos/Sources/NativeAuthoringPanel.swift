@@ -161,11 +161,11 @@ final class NativeAuthoringViewModel: ObservableObject, CustomReflectable {
         defer { busy = false }
         do {
             let value = try await mappingLoader()
-            try value.preparationDeliveryCurrent()
             guard !Task.isCancelled, current == generation else { return }
+            try value.preparationDeliveryCurrent()
             mappingContext = value; status = "Choose an installed binding and edit the mapping. Import and assessment are separate."
         } catch {
-            guard current == generation else { return }
+            guard !Task.isCancelled, current == generation else { return }
             retireAfterFailure(error)
             self.error = "Installed mapping context unavailable. Reload the selected controller and try again."
         }

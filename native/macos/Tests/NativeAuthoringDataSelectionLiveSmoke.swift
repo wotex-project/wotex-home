@@ -115,8 +115,13 @@ struct NativeAuthoringDataSelectionLiveSmoke {
         }
         model.selectionURL = root.appendingPathComponent("selections.json")
         await model.prepareManual()
-        if mode == "selection-refused" {
-            try require(model.details.isEmpty && model.error != nil && model.ownedDraft?.receipt.operation == owned.receipt.operation && journal.entries.isEmpty, "selection refusal")
+        if mode == "selection-refused" || mode == "selection-retired" {
+            try require(model.details.isEmpty && model.error != nil && journal.entries.isEmpty, "selection refusal")
+            if mode == "selection-retired" {
+                try require(model.ownedDraft == nil && model.selectionURL == nil, "retired private draft")
+            } else {
+                try require(model.ownedDraft?.receipt.operation == owned.receipt.operation, "preserved draft for \(root.lastPathComponent)")
+            }
             print("refused"); return
         }
         try require(!model.details.isEmpty && !model.canSubmit && journal.entries.isEmpty, "selected assessment", model.error)

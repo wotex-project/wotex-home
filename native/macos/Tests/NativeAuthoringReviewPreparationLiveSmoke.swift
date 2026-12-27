@@ -129,7 +129,11 @@ struct NativeAuthoringReviewPreparationLiveSmoke {
                 }
                 await gate.release(); await pending.value
                 guard delayed.details.isEmpty, !delayed.canSubmit, delayed.receipt == nil, !delayed.busy else { exit(1) }
-                if ["session", "wake", "cancel"].contains(event) { guard delayed.reviewCitations.count == savedCount else { exit(1) } }
+                if event == "session" || event == "wake" {
+                    guard delayed.reviewCitations.isEmpty, delayed.reviewUnresolved.isEmpty else { exit(1) }
+                } else if event == "cancel" {
+                    guard delayed.reviewCitations.count == savedCount else { exit(1) }
+                }
             }
             model.reviewCitations.append(NativeReviewCitationRow()); guard !model.canPrepareReview, model.details.isEmpty else { exit(1) }
             model.removeReviewCitation(model.reviewCitations.last!.id); await model.prepareReview()

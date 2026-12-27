@@ -96,7 +96,10 @@ must not be reused by lookup/retry or inferred from missing status.
 
 At most one prepare/submit is active. Shared app busy/session guards include this
 model. Input/session/access/sleep/wake change retires prepared display and delayed
-publication. If the original is already durably retained, display retirement does
+publication. On session replacement, wake or failure to verify a stored reference,
+clear private editor text and the in-memory draft. Local input errors, including malformed selection JSON, keep the draft
+available for correction. Cancelling a context read discards the reply and
+preserves the input unless the session has also been retired. If the original is already durably retained, display retirement does
 not erase it or cancel an in-flight Store call; Activity recovery keeps its same
 recorded owner. Session change remains refused while work is active. No timer,
 automatic request, new durable ID or AI/provider export is introduced.
