@@ -1,6 +1,6 @@
 # WOH.06 — English voice and conversational Home control
 
-Version: 0.3.0. Updated: 2026-11-01. Status: accepted target, partial implementation.
+Version: 0.4.0. Updated: 2026-12-29. Status: accepted target, partial implementation.
 
 ## Purpose and current evidence
 
@@ -340,6 +340,30 @@ readable errors and reduced-motion/contrast preferences require installed
 English task evidence. Voice is an additional accessible input, not a reason
 to remove typed controls or make private results automatically audible.
 
+## Help when a light does not respond
+
+**H06-21 — C20, J09.** In Help, “Why is my lamp still off?” starts a
+read-only conversation. Show the last observation the operator can still
+read, its age and whether the original request reached the lamp. If only
+a transport acknowledgement exists, say that the lamp's state is unknown.
+Offer one check from the installed release guide and ask what the operator
+sees. Keep the same steps available offline without speech or a model.
+Help cannot retry a command, silence an alarm or give someone remote access.
+
+Let the operator contact a person immediately. Show the release contact and
+a short, editable problem description. Keep names, voice, activity and
+conversation history out. A [support export](WOH.16-release-recovery.md)
+requires its own current permission and preview. Saving it locally never
+sends it. The operator decides what to share and with whom.
+
+Only a separately admitted support service can offer in-app tracking.
+Bind one approved submission to the requester and recipient. On a lost
+response check that submission before offering another send. Show a private
+receipt once accepted, leave replies to the person taking over and use the
+same reference if the fix fails. Without that service offer a local copy
+and the contact route. Count a fix only when confirmed. Review recurring
+failed checks by guide version without collecting household details.
+
 ## Release acceptance
 
 **H06-20 — Evidence before availability.** Execute the cases below through the
@@ -385,6 +409,7 @@ passing a corpus does not establish a field safety/error-rate guarantee.
 | H06-T23 | Real detector test/report/loss and local convenience notices | Manufacturer-defined detection/siren independence remains separate; no missing-to-clear or UI-ack-to-hush transition |
 | H06-T24 | Duplicate/concurrent agent turns and scene members with shared limits plus native causal roots | Real shared admission and SQLite originals preserve both budgets; no extra Home generic counter, refunded root or hidden chunking |
 | H06-T25 | Restore/transfer/rollback of conversation associations and Home originals with revoked access | Native owner stays fenced, old freshness/grants do not revive, unknown obligations remain and disposed private context is not silently reintroduced |
+| H06-T26 | Light acknowledged, report absent, WAN lost, read grant then revoked | Guide remains available, no invented state, dispatch or automatic send. Revocation removes observations and export. With tracking enabled a lost acknowledgement produces one private request and a failed fix returns to it. |
 
 Existing H06-T1–T6 below retain the classifier/demonstration scope and their
 original unfulfilled evidence. They do not require installing DistilBERT to

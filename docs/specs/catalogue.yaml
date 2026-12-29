@@ -54,11 +54,11 @@ contracts:
     implementation_status: "partial"
     evidence_status: "missing"
   - id: "WOH.06"
-    version: "0.3.0"
+    version: "0.4.0"
     file: "WOH.06-local-intent.md"
     owns: "English voice, conversational Home control and qualified shared execution consumption"
     requires: ["WOH.05", "WOH.15", "refpath:local-agent-voice"]
-    required_cases: ["H06-T1", "H06-T2", "H06-T3", "H06-T4", "H06-T5", "H06-T6", "H06-T7", "H06-T8", "H06-T9", "H06-T10", "H06-T11", "H06-T12", "H06-T13", "H06-T14", "H06-T15", "H06-T16", "H06-T17", "H06-T18", "H06-T19", "H06-T20", "H06-T21", "H06-T22", "H06-T23", "H06-T24", "H06-T25"]
+    required_cases: ["H06-T1", "H06-T2", "H06-T3", "H06-T4", "H06-T5", "H06-T6", "H06-T7", "H06-T8", "H06-T9", "H06-T10", "H06-T11", "H06-T12", "H06-T13", "H06-T14", "H06-T15", "H06-T16", "H06-T17", "H06-T18", "H06-T19", "H06-T20", "H06-T21", "H06-T22", "H06-T23", "H06-T24", "H06-T25", "H06-T26"]
     implementation_status: "partial"
     evidence_status: "missing"
   - id: "WOH.07"
