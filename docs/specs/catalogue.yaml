@@ -54,7 +54,7 @@ contracts:
     implementation_status: "partial"
     evidence_status: "missing"
   - id: "WOH.06"
-    version: "0.5.0"
+    version: "0.6.0"
     file: "WOH.06-local-intent.md"
     owns: "English voice, conversational Home control and qualified shared execution consumption"
     requires: ["WOH.05", "WOH.15", "refpath:local-agent-voice"]

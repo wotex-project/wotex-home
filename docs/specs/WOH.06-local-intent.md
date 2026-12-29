@@ -1,6 +1,6 @@
 # WOH.06 — English voice and conversational Home control
 
-Version: 0.5.0. Updated: 2026-12-29. Status: accepted target, partial implementation.
+Version: 0.6.0. Updated: 2026-12-29. Status: accepted target, partial implementation.
 
 ## Purpose and current evidence
 
@@ -370,6 +370,13 @@ with **Yes** or **Still off**. The second answer returns to the same
 person's team without sending a command to the lamp. Count a fix only
 when confirmed. Review recurring failed checks by guide version without
 collecting household details.
+
+For H06-T26 apply Refpath SP.01 §4.4. Use Sequent in a separate test
+build to prove which observations the controller may show. A transport
+acknowledgement alone cannot prove that the lamp is on. Model grant
+withdrawal and a delayed support reply across reconnect. Refuse private
+playback and old drafts. Confirm that a current controller can still
+answer and that no branch sends a device command.
 
 ## Release acceptance
 
